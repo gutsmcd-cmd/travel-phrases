@@ -7,8 +7,8 @@ const DB = 'tabi-no-phrase'
 type Mine = { id: string; note: string; text: string }
 type Tab = 'all' | 'fav' | 'mine' | Cat
 
-let ui: Lang = 'ja'
-let t: Dict = dict.ja
+let ui: Lang = 'en'
+let t: Dict = dict.en
 let dest: Code = 'en'
 let tab: Tab = 'all'
 let query = ''
