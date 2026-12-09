@@ -11,7 +11,7 @@
 
 **English:** An offline phrasebook for Japanese travellers. Pick the local language, tap a phrase, and show it full-screen to the person you're talking to. Favorites, your own phrases, search, and an English UI. Free, no ads, no login, works offline. Data stays on your device.
 
-Live: https://gutsmcd-cmd.github.io/tabi-no-phrase/
+Live: https://gutsmcd-cmd.github.io/travel-phrases/
 
 ## Develop
 
